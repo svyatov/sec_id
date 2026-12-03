@@ -25,7 +25,7 @@ jobs:
 
     # No Bundler cache anywhere in this workflow: a restored cache is a poisoning vector
     # in a tag-triggered publish, and releases are rare enough that the cost is nothing.
-    - uses: ruby/setup-ruby@f9c4492e86def3e644ab32a0ef185eda5b0c20d0 # v1.342.0
+    - uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
       with:
         ruby-version: '4.0'
         bundler-cache: false
@@ -43,7 +43,7 @@ jobs:
       with:
         persist-credentials: false
 
-    - uses: ruby/setup-ruby@f9c4492e86def3e644ab32a0ef185eda5b0c20d0 # v1.342.0
+    - uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
       with:
         ruby-version: '4.0'
         bundler-cache: false
@@ -82,14 +82,14 @@ jobs:
         path: pkg/
 
     # This job installs no Gemfile dependencies; it only needs a Ruby to run `gem`.
-    - uses: ruby/setup-ruby@f9c4492e86def3e644ab32a0ef185eda5b0c20d0 # v1.342.0
+    - uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
       with:
         ruby-version: '4.0'
         bundler-cache: false
 
     # Exchanges this run's OIDC token for a short-lived publish token. No RubyGems API
     # key is stored anywhere, so there is nothing to steal between releases.
-    - uses: rubygems/configure-rubygems-credentials@dc5a8d8553e6ee01fc26761a49e99e733d17954a # v2.1.0
+    - uses: rubygems/configure-rubygems-credentials@c6ca7f4bac0e29c9bde8eeae0a0a986b27efa05f # v2.2.0
 
     # Explicit rather than implicit: signing behaviour varies by RubyGems client version,
     # and this is the same tool and version rubygems/release-gem calls internally.
