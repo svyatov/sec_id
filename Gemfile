@@ -28,7 +28,7 @@ gem 'rspec', '~> 3.9'
 gem 'rspec_junit_formatter'
 
 gem 'rubocop', '~> 1.93.0'
-gem 'rubocop-rspec', '~> 3.10.0'
+gem 'rubocop-rspec', '~> 3.11.0'
 
 # Type signatures (sig/) — dev/test only; the gem keeps zero runtime dependencies.
 gem 'rbs', '~> 4.2', require: false
