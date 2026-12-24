@@ -11,7 +11,7 @@ gemspec
 gem 'rake', '>= 13'
 
 group :development do
-  gem 'lefthook', '~> 2.2', require: false
+  gem 'lefthook', '~> 2.3', require: false
 end
 
 # ActiveModel/Rails validator (sec_id/active_model) — dev/test only; never a runtime dependency.
@@ -28,15 +28,15 @@ gem 'rspec', '~> 3.9'
 gem 'rspec_junit_formatter'
 
 gem 'rubocop', '~> 1.93.0'
-gem 'rubocop-rspec', '~> 3.10.0'
+gem 'rubocop-rspec', '~> 3.11.0'
 
 # Type signatures (sig/) — dev/test only; the gem keeps zero runtime dependencies.
-gem 'rbs', '~> 4.2', require: false
-gem 'steep', '~> 2.1', require: false
+gem 'rbs', '~> 4.3', require: false
+gem 'steep', '~> 2.2', require: false
 
 # API documentation (rake yard) and the 100%-coverage gate (rake yard:stats) — dev/test only.
 gem 'yard', '~> 0.9', require: false
 
-gem 'crap4ruby', '~> 0.2.4', require: false
+gem 'crap4ruby', '~> 0.2.5', require: false
 gem 'simplecov', '~> 1.3', require: false
 gem 'simplecov-cobertura', require: false
